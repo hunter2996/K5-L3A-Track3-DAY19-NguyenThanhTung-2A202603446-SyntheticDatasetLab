@@ -1,0 +1,45 @@
+{
+  "model": {
+    "repo_id": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "filename": "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+    "temperature": 0.7,
+    "max_tokens": 220,
+    "rollouts_per_task": 4,
+    "elapsed_seconds": 465.0
+  },
+  "num_tasks": 33,
+  "total_rollouts": 132,
+  "raw_v2_pass": 44,
+  "raw_v2_pass_rate": 0.3333,
+  "raw_v1_pass": 45,
+  "deduped_sft_kept": 25,
+  "total_rejected": 88,
+  "tasks_with_at_least_one_pass": 16,
+  "tasks_with_both_pass_and_fail": 11,
+  "tasks_all_pass": 5,
+  "tasks_all_fail": 17,
+  "dpo_pairs_generated": 27,
+  "by_difficulty": {
+    "easy": {
+      "total": 36,
+      "pass": 27,
+      "pass_rate": 0.75
+    },
+    "hard": {
+      "total": 48,
+      "pass": 7,
+      "pass_rate": 0.1458
+    },
+    "medium": {
+      "total": 48,
+      "pass": 10,
+      "pass_rate": 0.2083
+    }
+  },
+  "failure_reason_counts": {
+    "sql_operational_error": 65,
+    "primary_mismatch": 21,
+    "disallowed_statement_type": 1,
+    "counterfactual_mismatch": 1
+  }
+}

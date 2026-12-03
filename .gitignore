@@ -1,3 +1,7 @@
 .DS_Store
 __pycache__/
 .env
+.venv/
+.pytest_cache/
+models/
+*.gguf
